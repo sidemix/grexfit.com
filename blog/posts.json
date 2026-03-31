@@ -1,5 +1,13 @@
 [
   {
+    "slug": "how-long-should-you-rest-between-sets",
+    "title": "How Long Should You Rest Between Sets?",
+    "excerpt": "Rest too little and performance tanks. Rest too long and workouts drag. Here's what research says about optimal rest periods.",
+    "category": "Science",
+    "date": "2026-03-30",
+    "author": "Alex"
+  },
+  {
     "slug": "best-mobility-exercises-for-lifters",
     "title": "Best Mobility Exercises for Lifters (Don't Skip These)",
     "excerpt": "Tight hips and stiff shoulders kill your lifts. These mobility drills unlock better performance and prevent injury.",
@@ -33,7 +41,7 @@
   },
   {
     "slug": "deload-week-what-it-is-and-why-you-need-it",
-    "title": "Deload Week — What It Is and Why You Need It",
+    "title": "Deload Week \u2014 What It Is and Why You Need It",
     "excerpt": "Training hard every week burns you out. Deloads let you recover and come back stronger.",
     "category": "Recovery",
     "date": "2026-03-27",
@@ -81,8 +89,8 @@
   },
   {
     "slug": "intermittent-fasting-and-muscle-gain",
-    "title": "Intermittent Fasting and Muscle Gain — Does It Work?",
-    "excerpt": "Can you build muscle while fasting? The research says yes — if you do it right.",
+    "title": "Intermittent Fasting and Muscle Gain \u2014 Does It Work?",
+    "excerpt": "Can you build muscle while fasting? The research says yes \u2014 if you do it right.",
     "category": "Nutrition",
     "date": "2026-03-25",
     "author": "Alex"
@@ -121,7 +129,7 @@
   },
   {
     "slug": "cardio-vs-weights-for-fat-loss",
-    "title": "Cardio vs Weights for Fat Loss — Which Is Better?",
+    "title": "Cardio vs Weights for Fat Loss \u2014 Which Is Better?",
     "excerpt": "The old debate: cardio burns calories, weights build muscle. Here's what science says works best.",
     "category": "Fat Loss",
     "date": "2026-03-23",
@@ -169,7 +177,7 @@
   },
   {
     "slug": "meal-prep-for-muscle-gain",
-    "title": "Meal Prep for Muscle Gain — Simple, Cheap, Effective",
+    "title": "Meal Prep for Muscle Gain \u2014 Simple, Cheap, Effective",
     "excerpt": "You don't need fancy meals. Here's a week of muscle-building eating for under $50.",
     "category": "Nutrition",
     "date": "2026-03-20",
@@ -201,7 +209,7 @@
   },
   {
     "slug": "progressive-overload-explained-simply",
-    "title": "Progressive Overload Explained Simply — The Key to Getting Stronger",
+    "title": "Progressive Overload Explained Simply \u2014 The Key to Getting Stronger",
     "excerpt": "If you're not progressively overloading, you're not growing. Here's exactly how to do it.",
     "category": "Science",
     "date": "2026-03-19",
@@ -266,7 +274,7 @@
   {
     "slug": "how-sleep-affects-muscle-growth",
     "title": "How Sleep Affects Your Muscle Growth (More Than You Think)",
-    "excerpt": "You can train perfectly and eat perfectly — but if you sleep 5 hours, you're leaving gains on the table.",
+    "excerpt": "You can train perfectly and eat perfectly \u2014 but if you sleep 5 hours, you're leaving gains on the table.",
     "category": "Science",
     "date": "2026-03-16",
     "author": "Alex"
@@ -305,7 +313,7 @@
   },
   {
     "slug": "how-to-lose-belly-fat-the-real-way",
-    "title": "How to Lose Belly Fat — The Real Way (No Shortcuts)",
+    "title": "How to Lose Belly Fat \u2014 The Real Way (No Shortcuts)",
     "excerpt": "Spot reduction is a myth. Here's what actually works to lose stubborn belly fat.",
     "category": "Fat Loss",
     "date": "2026-03-15",
@@ -322,7 +330,7 @@
   {
     "slug": "best-workout-routine-for-beginners-2026",
     "title": "Best Workout Routine for Beginners in 2026",
-    "excerpt": "Starting your fitness journey? Here's a no-BS beginner workout plan that actually works — no gym experience required.",
+    "excerpt": "Starting your fitness journey? Here's a no-BS beginner workout plan that actually works \u2014 no gym experience required.",
     "category": "Workouts",
     "date": "2026-03-15",
     "author": "Alex"
@@ -330,14 +338,14 @@
   {
     "slug": "how-ai-personal-trainers-are-changing-fitness",
     "title": "How AI Personal Trainers Are Changing Fitness Forever",
-    "excerpt": "Forget expensive gym memberships and cookie-cutter programs. AI coaches adapt to YOU — your schedule, your equipment, your goals.",
+    "excerpt": "Forget expensive gym memberships and cookie-cutter programs. AI coaches adapt to YOU \u2014 your schedule, your equipment, your goals.",
     "category": "Technology",
     "date": "2026-03-15",
     "author": "Alex"
   },
   {
     "slug": "5-exercises-you-can-do-anywhere-no-equipment",
-    "title": "5 Exercises You Can Do Anywhere — No Equipment Needed",
+    "title": "5 Exercises You Can Do Anywhere \u2014 No Equipment Needed",
     "excerpt": "Hotel room, backyard, living room. These 5 moves build real muscle with zero equipment.",
     "category": "Workouts",
     "date": "2026-03-15",
