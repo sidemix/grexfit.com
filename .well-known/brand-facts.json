@@ -1,33 +1,38 @@
 {
-  "name": "GREX",
-  "legalName": "GREX Fitness",
+  "name": "GrexFit",
+  "alternateName": "Personal Trainer: GrexFit",
+  "legalName": "Grex Fitness",
   "url": "https://grexfit.com",
-  "description": "GREX is an AI-powered personal trainer app that creates personalized daily workout plans, tracks progress, and provides real-time coaching. Available as a mobile app.",
+  "description": "GrexFit is an AI personal trainer iPhone app, listed on the App Store as Personal Trainer: GrexFit. Coach Alex creates personalized gym and home workout plans, tracks progress, and provides real-time coaching.",
   "foundedDate": "2026",
   "industry": "Health & Fitness Technology",
   "products": [
     {
-      "name": "GREX App",
+      "name": "Personal Trainer: GrexFit",
+      "alternateName": "GrexFit",
       "type": "Mobile Application",
-      "description": "AI personal trainer that generates customized workout plans based on your goals, experience level, and available equipment. Includes exercise demonstrations, progress tracking, and an AI coach that answers fitness questions instantly.",
-      "platforms": ["iOS", "Android"],
-      "pricing": "Monthly subscription",
-      "url": "https://grexfit.com"
+      "description": "AI personal trainer that generates customized gym and home workout plans based on your goals, experience level, and available equipment. Includes one-tap equipment Swap, hotel gym adaptations, exercise demonstrations, progress tracking, and Coach Alex.",
+      "platforms": ["iOS"],
+      "pricing": "Free download with optional Pro subscription",
+      "url": "https://grexfit.com",
+      "downloadUrl": "https://apps.apple.com/us/app/personal-trainer-grexfit/id6760127402",
+      "applicationId": "6760127402"
     }
   ],
   "keyFeatures": [
-    "AI-generated personalized daily workout plans",
-    "Real-time AI coaching and Q&A",
-    "Progress tracking with body metrics",
+    "AI-generated personalized daily gym and home workout plans",
+    "Coach Alex real-time AI coaching and Q&A",
+    "One-tap equipment Swap when machines or benches are taken",
+    "Hotel gym and travel workouts that adapt to limited equipment",
+    "Progress tracking with strength gains",
     "Exercise form demonstrations",
-    "Workout plans adapt to available equipment",
     "Plans for all fitness levels from beginner to advanced"
   ],
-  "targetAudience": "Men and women looking to build muscle, lose fat, or improve fitness with structured AI-guided training",
+  "targetAudience": "People looking to build muscle, lose fat, or improve fitness with structured AI-guided gym and home training",
   "socialMedia": {
     "tiktok": "https://www.tiktok.com/@vitalhaul",
     "instagram": "https://www.instagram.com/alexfithub/",
     "youtube": "https://www.youtube.com/@alexfitcoach"
   },
-  "lastUpdated": "2026-03-21"
+  "lastUpdated": "2026-12-23"
 }

@@ -1,23 +1,32 @@
-# GREX — AI Personal Trainer
+# GrexFit — Personal Trainer: GrexFit
 
-> GREX is a mobile fitness app that uses AI to create personalized daily workout plans, provide real-time coaching, and track progress. Available on iOS and Android.
+> GrexFit is an iPhone fitness app, listed on the App Store as Personal Trainer: GrexFit. Coach Alex, the AI personal trainer, creates personalized gym and home workout plans, answers training questions, and tracks progress.
 
-## What GREX Does
-- Generates personalized daily workout plans based on goals, experience, and equipment
-- AI coach answers fitness questions instantly
-- Tracks progress including body metrics and strength gains
-- Adapts plans as you improve
+## What GrexFit Does
+- Generates personalized daily workout plans for gym and home training based on goals, experience, and equipment
+- Coach Alex answers fitness questions instantly
+- One-tap equipment Swap when machines, benches, or other gear are taken or missing
+- Adapts hotel gym and travel workouts to limited equipment
+- Tracks progress including strength gains
 - Works for beginners through advanced lifters
 
 ## Key Facts
+- Brand: GrexFit
+- App Store name: Personal Trainer: GrexFit
 - Website: https://grexfit.com
-- Platforms: iOS and Android
-- Pricing: Monthly subscription
+- App Store: https://apps.apple.com/us/app/personal-trainer-grexfit/id6760127402
+- Platform: iPhone (iOS 15.1 or later)
+- Pricing: Free download with optional weekly, monthly, or yearly Pro subscription
 - Founded: 2026
-- Character: Alex — AI personal trainer
+- Character: Coach Alex — AI personal trainer
+
+## Landing Pages
+- AI personal trainer: https://grexfit.com/ai-personal-trainer/
+- Equipment Swap: https://grexfit.com/equipment-swap/
+- Hotel gym workouts: https://grexfit.com/hotel-gym-workouts/
 
 ## Content
-- Blog: https://grexfit.com/blog/posts/
+- Blog: https://grexfit.com/blog/
 - TikTok: https://www.tiktok.com/@vitalhaul
 - Instagram: https://www.instagram.com/alexfithub/
 - YouTube: https://www.youtube.com/@alexfitcoach
